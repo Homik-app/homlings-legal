@@ -1,0 +1,79 @@
+<!doctype html>
+<!-- ПОМЕНЯТЬ В ДЕНЬ ПУБЛИКАЦИИ / CHANGE ON PUBLICATION DAY: дата вступления в силу — в теге time ниже (одно место в каждом файле; поменять в privacy-ru.html и privacy-en.html одинаково, а также в приложении assets/legal). -->
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Политика конфиденциальности приложения Homlings</title>
+<meta name="description" content="Политика конфиденциальности приложения Homlings">
+<meta name="color-scheme" content="light dark">
+<style>:root{--bg:#ECE7DF;--card:#F7F4EC;--ink:#151515;--muted:#5C564E;--lime:#D3EE3B;--line:#D9D2C6;--link:#2F5B00}
+@media (prefers-color-scheme:dark){:root{--bg:#1B1A17;--card:#25231F;--ink:#F1EDE4;--muted:#B5AEA2;--lime:#D3EE3B;--line:#3A372F;--link:#C5E34A}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:16px}
+header.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:8px 0 16px}
+.brand{font-weight:800;font-size:1.1rem;color:var(--ink);text-decoration:none}
+.lang a{display:inline-block;padding:6px 14px;border-radius:999px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:600}
+main{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px 16px}
+h1{font-size:1.6rem;line-height:1.2;margin:0 0 12px;font-weight:800;overflow-wrap:anywhere}
+h1 mark{background:var(--lime);color:#151515;border-radius:10px;padding:0 8px}
+h2{font-size:1.2rem;margin:28px 0 8px;font-weight:800}
+p{margin:0 0 12px;overflow-wrap:anywhere}
+a{color:var(--link)}
+table{width:100%;border-collapse:collapse;margin:8px 0 12px;font-size:.95rem}
+th,td{text-align:left;vertical-align:top;padding:8px;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+th{font-weight:700}
+footer{padding:16px 0;color:var(--muted);font-size:.9rem}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin:16px 0}
+.btn{display:inline-block;padding:12px 20px;border-radius:999px;background:var(--lime);color:#151515;font-weight:700;text-decoration:none}
+.btn.alt{background:transparent;border:2px solid var(--ink);color:var(--ink)}
+@media (max-width:600px){
+table,thead,tbody,tr,th,td{display:block}thead{position:absolute;left:-9999px}
+tr{border:1px solid var(--line);border-radius:12px;margin:0 0 10px;padding:4px 0}
+td{border:0;padding:4px 12px}td::before{content:attr(data-label) ": ";font-weight:700}}
+@media (min-width:700px){main{padding:28px}h1{font-size:2rem}}</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><a class="brand" href="index.html">Homlings</a><nav class="lang" aria-label="Язык"><a href="privacy-en.html" hreflang="en">English</a></nav></header>
+<main>
+<h1>Политика конфиденциальности приложения Homlings</h1>
+<p>Разработчик: Homik<br>
+Связь по вопросам приватности: <a href="mailto:homlings.app@gmail.com">homlings.app@gmail.com</a></p>
+<p>Дата вступления в силу: <time datetime="2026-12-02">2 декабря 2026</time></p>
+<h2>Коротко</h2>
+<p>В Homlings нет регистрации, рекламы и собственного сервера разработчика. То, что вы вносите в приложение, хранится на вашем телефоне. Некоторые функции обращаются к сторонним сервисам, а библиотека Google ML Kit передаёт Google техническую статистику. Ниже — подробности.</p>
+<h2>Что хранится на телефоне</h2>
+<p>Счета, операции, бюджеты, подписки и фото чеков; продукты, лекарства и их сроки; сведения о питомцах, включая фото и снимки ветпаспорта; напоминания; записи настроения и заметки; настройки приложения. Разработчик не получает эти данные. База данных приложения не шифруется самим приложением; она защищена средствами Android.</p>
+<h2>Что уходит в интернет</h2>
+<table><thead><tr><th scope="col">Когда</th><th scope="col">Что отправляется</th><th scope="col">Кому</th></tr></thead><tbody><tr><td data-label="Когда">Обновление курсов валют</td><td data-label="Что отправляется">запрос курса и нужная дата</td><td data-label="Кому">Банк России (cbr.ru); если недоступен — Нацбанк Беларуси (nbrb.by)</td></tr><tr><td data-label="Когда">Поиск продукта по штрихкоду</td><td data-label="Что отправляется">номер штрихкода</td><td data-label="Кому">Open Food Facts</td></tr><tr><td data-label="Когда">Только если вы сами включили «Искать обложку в интернете» (по умолчанию выключено): вы набираете название напоминалки — поиск обложки и даты</td><td data-label="Что отправляется">набранный текст; загрузка картинок</td><td data-label="Кому">TVmaze, Википедия и Викисклад (набор зависит от типа напоминалки)</td></tr></tbody></table>
+<p>Пока переключатель выключен, название напоминалки никуда не отправляется. Картинки, уже сохранённые на карточках, показываются из памяти устройства.</p>
+<p>Как при любом обращении в интернет, эти сервисы получают IP-адрес и технические сведения о запросе. Приложение указывает своё название и версию; в запросах к Open Food Facts и сервисам Wikimedia — также контакт разработчика. Обработку данных этими сервисами определяют их собственные политики.</p>
+<h2>Камера и фото</h2>
+<p>Камера используется для чтения QR-кода и штрихкода, съёмки чека и страницы ветпаспорта — только по вашему действию. Фото из галереи выбирается через системное окно: приложение получает только выбранный файл. Распознавание текста чека выполняется на телефоне; фото и содержимое чека приложение никуда не отправляет.</p>
+<h2>Google ML Kit и сервисы Google Play</h2>
+<p>Для чтения кодов и обрезки фото чека используются библиотеки Google ML Kit (сканер штрихкодов, сканер документов; последний работает через сервисы Google Play). Обработка изображений идёт на устройстве, но ML Kit передаёт Google техническую статистику: по <a href="https://developers.google.com/ml-kit/android-data-disclosure" rel="noopener">описанию Google</a> — сведения об устройстве и приложении, идентификатор установки, показатели производительности, настройки и коды ошибок; передача идёт по HTTPS и нужна для диагностики и анализа использования. Для сканера документов отдельного описания на этой странице нет. Подробнее: <a href="https://policies.google.com/privacy" rel="noopener">политика конфиденциальности Google</a>.</p>
+<h2>Распознавание текста</h2>
+<p>Текст чека читает библиотека ONNX Runtime (Microsoft) с моделями PaddleOCR прямо на телефоне. Её встроенная отправка телеметрии в приложении отключена; фото и текст чека не покидают устройство.</p>
+<h2>Уведомления</h2>
+<p>Напоминания создаются на телефоне. Разрешения на уведомления и точное время вы можете отозвать в настройках Android.</p>
+<h2>Резервные копии и перенос</h2>
+<p><strong>Копия Android.</strong> Если на телефоне включено резервное копирование Android, в вашу учётную запись Google могут сохраняться настройки приложения. База данных, фото чеков и фото питомцев в облачную копию не включаются. При прямом переносе на новый телефон средствами Android данные приложения могут переноситься. Этой копией управляет Google и вы.</p>
+<h2>Экспорт</h2>
+<p>Выгрузку операций в CSV вы отправляете сами через системное окно «Поделиться» — туда, куда выберете.</p>
+<h2>Хранение и удаление</h2>
+<p>Данные на телефоне хранятся, пока вы их не удалите. Можно удалять отдельные записи в приложении; чтобы удалить всё — «Настройки Android → Приложения → Homlings → Хранилище → Очистить» или удалить приложение. Копию настроек в Google можно удалить в настройках резервного копирования Google. Выгруженные вами файлы удаляются там, куда вы их сохранили. У разработчика копии ваших данных нет. Об удалении статистики, полученной Google или другими сервисами, нужно обращаться к ним.</p>
+<h2>Безопасность</h2>
+<p>Сетевые запросы приложения идут только по HTTPS. Защитите телефон блокировкой экрана.</p>
+<h2>Здоровье</h2>
+<p>Homlings не является медицинским изделием, не диагностирует, не лечит и не предотвращает заболевания. По вопросам здоровья обращайтесь к врачу, о здоровье питомца — к ветеринару.</p>
+<h2>Дети</h2>
+<p>Приложение предназначено для лиц от 18 лет и не рассчитано на детей.</p>
+<h2>Изменения</h2>
+<p>Новая редакция публикуется по этому адресу с новой датой.</p>
+</main>
+<footer>Разработчик: Homik · Связь: <a href="mailto:homlings.app@gmail.com">homlings.app@gmail.com</a></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!doctype html>
+<!-- ПОМЕНЯТЬ В ДЕНЬ ПУБЛИКАЦИИ / CHANGE ON PUBLICATION DAY: дата вступления в силу — в теге time ниже (одно место в каждом файле; поменять в privacy-ru.html и privacy-en.html одинаково, а также в приложении assets/legal). -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Homlings — Privacy Policy</title>
+<meta name="description" content="Homlings app privacy policy">
+<meta name="color-scheme" content="light dark">
+<style>:root{--bg:#ECE7DF;--card:#F7F4EC;--ink:#151515;--muted:#5C564E;--lime:#D3EE3B;--line:#D9D2C6;--link:#2F5B00}
+@media (prefers-color-scheme:dark){:root{--bg:#1B1A17;--card:#25231F;--ink:#F1EDE4;--muted:#B5AEA2;--lime:#D3EE3B;--line:#3A372F;--link:#C5E34A}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:16px}
+header.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:8px 0 16px}
+.brand{font-weight:800;font-size:1.1rem;color:var(--ink);text-decoration:none}
+.lang a{display:inline-block;padding:6px 14px;border-radius:999px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:600}
+main{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px 16px}
+h1{font-size:1.6rem;line-height:1.2;margin:0 0 12px;font-weight:800;overflow-wrap:anywhere}
+h1 mark{background:var(--lime);color:#151515;border-radius:10px;padding:0 8px}
+h2{font-size:1.2rem;margin:28px 0 8px;font-weight:800}
+p{margin:0 0 12px;overflow-wrap:anywhere}
+a{color:var(--link)}
+table{width:100%;border-collapse:collapse;margin:8px 0 12px;font-size:.95rem}
+th,td{text-align:left;vertical-align:top;padding:8px;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+th{font-weight:700}
+footer{padding:16px 0;color:var(--muted);font-size:.9rem}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin:16px 0}
+.btn{display:inline-block;padding:12px 20px;border-radius:999px;background:var(--lime);color:#151515;font-weight:700;text-decoration:none}
+.btn.alt{background:transparent;border:2px solid var(--ink);color:var(--ink)}
+@media (max-width:600px){
+table,thead,tbody,tr,th,td{display:block}thead{position:absolute;left:-9999px}
+tr{border:1px solid var(--line);border-radius:12px;margin:0 0 10px;padding:4px 0}
+td{border:0;padding:4px 12px}td::before{content:attr(data-label) ": ";font-weight:700}}
+@media (min-width:700px){main{padding:28px}h1{font-size:2rem}}</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><a class="brand" href="index.html">Homlings</a><nav class="lang" aria-label="Language"><a href="privacy-ru.html" hreflang="ru">Русский</a></nav></header>
+<main>
+<h1>Homlings — Privacy Policy</h1>
+<p>Developer: Homik<br>
+Privacy contact: <a href="mailto:homlings.app@gmail.com">homlings.app@gmail.com</a></p>
+<p>Effective date: <time datetime="2026-12-02">December 2, 2026</time></p>
+<h2>In short</h2>
+<p>Homlings has no sign-up, no ads and no developer-run server. What you enter in the app is stored on your phone. Some features contact third-party services, and the Google ML Kit library sends technical statistics to Google. Details below.</p>
+<h2>Stored on your phone</h2>
+<p>Accounts, transactions, budgets, subscriptions and receipt photos; food, medicines and their expiry dates; pet records, including photos and vet passport pages; reminders; mood entries and notes; app settings. The developer does not receive this data. The app does not encrypt its database itself; it relies on Android's protection.</p>
+<h2>What goes online</h2>
+<table><thead><tr><th scope="col">When</th><th scope="col">What is sent</th><th scope="col">To whom</th></tr></thead><tbody><tr><td data-label="When">Updating exchange rates</td><td data-label="What is sent">the rate request and date</td><td data-label="To whom">Bank of Russia (cbr.ru); if unavailable, National Bank of Belarus (nbrb.by)</td></tr><tr><td data-label="When">Looking up a product by barcode</td><td data-label="What is sent">the barcode number</td><td data-label="To whom">Open Food Facts</td></tr><tr><td data-label="When">Only if you turn on "Look up covers online" yourself (off by default): while you type a reminder title (cover and release date search)</td><td data-label="What is sent">the typed text; image downloads</td><td data-label="To whom">TVmaze, Wikipedia and Wikimedia Commons (depending on the reminder type)</td></tr></tbody></table>
+<p>While the switch is off, the reminder title is not sent anywhere. Pictures already saved on cards are shown from the device storage.</p>
+<p>As with any internet request, these services receive your IP address and technical request details. The app states its name and version; requests to Open Food Facts and Wikimedia services also include the developer's contact. Each service handles data under its own policy.</p>
+<h2>Camera and photos</h2>
+<p>The camera is used to read QR codes and barcodes and to photograph receipts and vet passport pages, only when you ask. Gallery photos are chosen in the system picker, so the app gets only the file you pick. Receipt text is recognized on your phone; the app does not send the photo or the receipt contents anywhere.</p>
+<h2>Google ML Kit and Google Play services</h2>
+<p>Google ML Kit libraries read codes and crop receipt photos (barcode scanning and document scanner; the latter runs through Google Play services). Images are processed on the device, but ML Kit sends technical statistics to Google: according to <a href="https://developers.google.com/ml-kit/android-data-disclosure" rel="noopener">Google's disclosure</a>, device and app information, a per-installation identifier, performance metrics, configuration and error codes, sent over HTTPS for diagnostics and usage analytics. That page has no separate section for the document scanner. See also the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.</p>
+<h2>Text recognition</h2>
+<p>Receipt text is read on the phone by the ONNX Runtime library (Microsoft) with PaddleOCR models. Its built-in telemetry is disabled in the app; the receipt photo and text never leave the device.</p>
+<h2>Notifications</h2>
+<p>Reminders are scheduled on your phone. You can revoke the notification and exact-time permissions in Android settings.</p>
+<h2>Backup and transfer</h2>
+<p><strong>Android backup.</strong> If Android backup is on, app settings may be saved to your Google account. The database, receipt photos and pet photos are excluded from cloud backup. A direct device-to-device transfer by Android may move the app's data to your new phone. Google and you control that copy.</p>
+<h2>Export</h2>
+<p>You share the CSV export of transactions yourself, through the system share sheet.</p>
+<h2>Retention and deletion</h2>
+<p>Data stays on your phone until you delete it. Delete individual entries in the app; to delete everything use Android Settings → Apps → Homlings → Storage → Clear data, or uninstall the app. You can delete the settings backup in your Google backup settings. Delete exported files wherever you saved them. The developer holds no copy of your data. For statistics received by Google or other services, contact them.</p>
+<h2>Security</h2>
+<p>The app's network requests use HTTPS only. Protect your phone with a screen lock.</p>
+<h2>Health</h2>
+<p>Homlings is not a medical device and does not diagnose, treat, cure, or prevent any medical condition. Consult a healthcare professional for medical advice; for your pet, consult a veterinarian.</p>
+<h2>Children</h2>
+<p>The app is intended for people aged 18 and over and is not directed at children.</p>
+<h2>Changes</h2>
+<p>New versions are published at this address with a new date.</p>
+</main>
+<footer>Developer: Homik · Contact: <a href="mailto:homlings.app@gmail.com">homlings.app@gmail.com</a></footer>
+</div>
+</body>
+</html>
